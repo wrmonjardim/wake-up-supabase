@@ -69,7 +69,7 @@ jobs:
             HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" \
               -X POST \
               -H "apikey: $KEY" \
-              -H "Authorization: Bearer $KEY" \
+             
               -H "Content-Type: application/json" \
               -H "Prefer: return=minimal" \
               --data "$BODY" \
